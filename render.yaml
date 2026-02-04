@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: unlock-pdf
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
